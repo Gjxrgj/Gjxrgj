@@ -1,5 +1,5 @@
 
-**Full-Stack Developer | Java, React**  
+## **Full-Stack Developer | Java, React**  
 
 I’m a Full-Stack Developer with 2+ years of experience building scalable web and mobile applications. I specialize in **Java Spring Boot** backends, **React/React Native** frontends, and relational & NoSQL databases. I enjoy designing efficient systems, learning cutting-edge technologies, and delivering user-focused solutions.
 
